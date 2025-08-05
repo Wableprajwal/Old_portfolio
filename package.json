@@ -2,7 +2,7 @@
   "name": "react-portfolio-starter-code-files",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://wableprajwal.github.io/portfolio_PPW",
+  "homepage": "https://wableprajwal.github.io",
   "dependencies": {
     "@testing-library/jest-dom": "^6.1.4",
     "@testing-library/react": "^14.0.0",
